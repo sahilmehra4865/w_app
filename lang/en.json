@@ -1,0 +1,18 @@
+{
+  "weather": "Weather",
+  "app_title": "Weather App",
+  "splash_subtitle": "Live forecast and thought of the day",
+  "search_city": "Search city",
+  "today": "Today",
+  "feels_like": "Feels like",
+  "humidity": "Humidity",
+  "wind": "Wind",
+  "wind_speed_format": "{speed} m/s",
+  "days_forCast": "5-Day Forecast",
+  "loading_thought": "Loading thought of the day...",
+  "thought_of_the_day": "Thought of the day",
+  "search_for_city": "Search for a city to see the weather",
+  "retry": "Retry",
+  "quote_author_line": "- {author}",
+  "route_not_found": "No route defined for {route}"
+}
